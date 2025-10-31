@@ -1,0 +1,301 @@
+*{
+    margin: 0;
+    line-height: 35px;
+}
+::selection{
+    background-color:hsla(202, 11%, 66%, 0) ;
+}
+body{
+    background-image: url(images/bg-header-desktop.png);
+    background-repeat: no-repeat;
+    font-family: "Bai Jamjuree", sans-serif;
+    line-height: 27px;
+}
+ .sec1{
+     text-align: center;
+ }
+.logo{
+    width: 11vh;
+    margin: 7% 35% ;
+}
+.p1{
+font-size: 45px;
+font-weight: 600;
+color: hsl(210, 10%, 33%);
+margin: 0 5%;
+}
+.p2{
+font-size: 20px;
+margin: 20px;
+color:  hsl(201, 11%, 66%);
+}
+.butt{
+    display: flex;
+    justify-content: center;
+}
+.zr{
+    width: 250px;
+    height: 50px;
+    margin: 2% 0 2% 2%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    /* text-align: center; */
+}
+.butt1{
+    background-color: hsl(171, 66%, 44%);
+    box-shadow: 5px 5px 5px hsl(171, 58%, 25%);
+    border-bottom: 3px solid hsl(171, 58%, 37%);
+}
+.butt2{
+    background-color:  hsl(233, 100%, 69%);
+    box-shadow: 5px 5px 5px hsl(233, 44%, 38%);
+    border-bottom: 3px solid hsl(234, 100%, 65%);
+}
+.zr:active{
+    background-color:  hsl(233, 43%, 43%);
+    border-bottom:none;
+    transform: scale(0.95);
+}
+.butt1:active{
+    background-color: hsl(171, 64%, 30%);
+}
+.p3{
+    font-size: 30px;
+    font-weight: 600;
+    color: hsl(210, 10%, 33%); 
+    margin: 20% 10% 0;
+}
+.p4{
+    font-size: 18px;
+    margin: 20px;
+    color:  hsl(201, 11%, 66%);
+}
+.sec2{
+    display: flex;
+}
+
+.comp{
+    width: 50%;
+    margin:3% 10% 0 -3% ;
+}
+
+.p5,
+.p7,
+.p9{
+    font-size: 25px;
+    font-weight: 600;
+    color: hsl(210, 10%, 33%);
+    margin-top: 10%;
+    display: flex;
+    justify-content: center;
+}
+.para{
+    margin-top: 6%;
+}
+.p6,
+.p8,
+.p10{
+    font-size: 16px;
+    margin: 20px 5%;
+    color:  hsl(201, 11%, 66%);
+    display: flex;
+    justify-content: center;
+}
+.p11{
+    font-size: 30px;
+    font-weight: 600;
+    color: hsl(210, 10%, 33%);
+    text-align: center;
+    margin: 10% 0 3% 0;
+}
+.p12{
+    font-size: 17px;
+    margin: 20px 20%;
+    color:  hsl(201, 11%, 66%); 
+    text-align: center;
+}
+.comp2{
+    width: 60%;
+    margin: 5% 20%;
+}
+.p13{
+    margin:  0 10%;
+    font-size: 30px;
+    font-weight: 600;
+    color: hsl(210, 10%, 33%);
+    text-align: center;
+}
+.p14{
+    font-size: 18px;
+    margin: 20px 5% 5%;
+    color:  hsl(201, 11%, 66%); 
+    text-align: center;
+}
+.sec4{
+    display: flex;
+    margin: 0;
+    justify-content: space-around;
+}
+.block,
+.text,
+.eye{
+    margin: 20px 45% ;
+    display: flex;
+    height: 27px;
+}
+.p15,
+.p17,
+.p19{
+    font-size: 22px;
+    font-weight: 600;
+    color: hsl(210, 10%, 33%);
+    text-align: center;
+    margin: 3%;
+}
+.p16,
+.p18,
+.p20{
+    font-size: 16px;
+    color:  hsl(201, 11%, 66%); 
+    text-align: center;
+}
+.sec5{
+   margin: 0 10%;
+   
+}
+
+.sora{
+    width: 13%;
+    margin: 7% 3.1%;
+}
+
+.p21{
+    font-size: 25px;
+    font-weight: 600;
+    color: hsl(210, 10%, 33%);
+    margin:70px 15% 2%  ;
+    text-align: center;
+}
+.p22{
+    font-size: 17px;
+    margin: 20px 20px 40px;
+    color:  hsl(201, 11%, 66%);
+    text-align: center;
+}
+
+.zorar{
+    margin-bottom: 10%;
+}
+.foot{
+    background-color: rgb(226, 226, 226);
+    display: flex;
+}
+
+.logo22 {
+    width: 60%;
+    margin: 35% 0% 1% 110%}
+
+
+.foot1{
+    display: grid;
+    grid-template-columns: repeat(3,130px);
+    grid-template-rows: repeat(2,50px);
+    font-weight: 700;
+    color: hsl(201, 11%, 66%);
+    margin: 26px 25% 0 19%;
+    cursor: pointer;
+}
+.foot11:hover{
+    color:  hsl(171, 66%, 44%);
+    
+}
+.foot2{
+margin: 4% 0;
+display: flex;
+justify-content: center;
+
+}
+.social{
+    margin: 7px 7px 20px;
+    cursor: pointer;
+}
+.social:hover{
+    filter: invert(63%) sepia(33%) saturate(866%) hue-rotate(121deg) brightness(90%) contrast(89%);
+}
+
+
+
+@media(max-width:600px){
+    
+    .p1{
+        font-size: 30px;
+    }
+    .butt{
+        flex-direction: column;
+        align-items: center;  
+    }
+    .sec2{
+        display: block;
+        
+    }
+    .comp{
+        width: 80%;
+        margin: 0 12.5%;
+    }
+    .p6,
+    .p8,
+    .p10{
+        text-align: center;
+    }
+    .comp2{
+        width: 80%;
+        margin: 5% 10%;
+    }
+    .p11{
+        margin: 50% 10% 0;
+    }
+    .sec4{
+        display: block;
+    }
+
+    .sec5{
+        margin: 0;
+        display: flex;
+        flex-flow: column;
+        align-items: center;
+    }
+    .sora{
+        width: auto;
+    }
+         
+    .foot{
+        display: block;
+    }
+    .foot1{
+        display: flex;
+        flex-flow: column;
+        align-items: center;
+        margin: 30px 0 0 0;}
+       .logo22{
+            width: 20%;
+            margin: 7% 0% -5% 40%;
+        }
+        
+    .foot11{
+        margin: 10px;
+    }
+
+    }
+
+        
+
+
+
+
+
+
